@@ -1,0 +1,47 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+*.slx
+*.slxc
+*.mdl
+*.mdlp
+*.sfproj
+*.sldd
+*.mldatx
+simulink*.m
+slprj/
+sldemo_*
+*.autosave
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Simulation outputs
+results/
+*.csv
+*.xlsx
+
+# Logs
+*.log
